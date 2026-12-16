@@ -3,6 +3,8 @@
 
 A beginner-friendly Streamlit sales assistant built with Python, SQLite, Pandas and Google's Gemini API.
 
+Live :- https://sales-assistantgit-hrtgp6w9jwafxau7sbaduk.streamlit.app/
+
 ## What the app includes
 
 - Gemini-powered chat assistant
