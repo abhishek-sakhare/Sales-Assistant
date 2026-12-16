@@ -1,0 +1,11 @@
+id,name,category,price,stock,description
+1,Acer Aspire Lite,Laptop,45990,10,Good for students and office work
+2,Lenovo IdeaPad Slim 5,Laptop,64990,7,Good for programming and multitasking
+3,ASUS VivoBook 16,Laptop,58990,5,Large screen for study and work
+4,HP Pavilion 14,Laptop,72990,4,Good performance for demanding work
+5,Moto G85,Mobile,17999,15,Good display and battery
+6,Motorola Edge 50 Fusion,Mobile,22999,10,Good camera and display
+7,Samsung Galaxy A35,Mobile,24999,8,Balanced phone for daily use
+8,Redmi Note 13 Pro,Mobile,21999,12,Good camera and storage
+9,Realme Buds Air 5,Accessories,2999,20,Wireless earbuds
+10,Sony WH-CH520,Accessories,4490,14,Wireless headphones
