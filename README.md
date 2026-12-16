@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sales Assistant (Gemini AI)
 
 A beginner-friendly Streamlit sales assistant built with Python, SQLite, Pandas and Google's Gemini API.
@@ -70,3 +71,7 @@ Open the local address shown in the terminal (usually http://localhost:8501).
 - The assistant cannot approve discounts or confirm live stock.
 - AI responses can still be wrong. Verify important information against the catalogue and a human sales representative.
 - API usage may have charges or rate limits depending on your Google account and current Gemini API terms.
+=======
+# Sales-Assistant
+A web-application for Sales Assistant 
+>>>>>>> 7f95dda0ace8d81ece30fbf53dc890bdbb1f50ae
